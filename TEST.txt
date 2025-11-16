@@ -1,0 +1,164 @@
+TEST 1  
+
+Symmetric key (keep this secret!):
+TWAxvfUk8unutbgveCaknyVTVYOmQVQLVyKjY7PEr9U=
+
+Symmetric ciphertext:
+b'gAAAAABpGjvl7EKX4hGpSU0f0xBmmciHf10prYu-NAfJiJkB70Bi-nmg4Pu5wiJ10j89goCuhtlY95IYi6jzc15swk4VixPvgg=='
+Decrypted (symmetric): message
+
+=== Asymmetric encryption demo (RSA) ===
+Public key (can be shared):
+-----BEGIN PUBLIC KEY-----
+MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAxiJk3qwWnmkOevBLsJjf
+b7CAeXkQKNKmnnmCNPOkSRaBarsVan/V042L/8RtQttXvMMnQK5eP9uu39vnNwjC
+mOVjcC9lT88O+wlbsr3de6aT7rEOWsjFZ7FjmrNzUoXPaZ592b05+an3DEWueMnX
+FtZ4pdv63WQWOOZm7MbSFpEJKqaL3yV9zMonZZxjZM4o+tnfUZAj2ZmUbkeyH4co
+PABV8iPTqMLrABNhy5eG0ongbsy8wOt2dYANYHJzTnJdkrru/6/dOK7kfql17M07
+gZe67UxleS3bRoBh98O8Ts3PhWTIRYYUSBIkIsOOa63c3ud03nMwl++xJQdVeuWW
+BQIDAQAB
+-----END PUBLIC KEY-----
+
+Private key (must be kept secret):
+-----BEGIN PRIVATE KEY-----
+MIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQDGImTerBaeaQ56
+8EuwmN9vsIB5eRAo0qaeeYI086RJFoFquxVqf9XTjYv/xG1C21e8wydArl4/267f
+2+c3CMKY5WNwL2VPzw77CVuyvd17ppPusQ5ayMVnsWOas3NShc9pnn3ZvTn5qfcM
+Ra54ydcW1nil2/rdZBY45mbsxtIWkQkqpovfJX3MyidlnGNkzij62d9RkCPZmZRu
+R7Ifhyg8AFXyI9OowusAE2HLl4bSieBuzLzA63Z1gA1gcnNOcl2Suu7/r904ruR+
+qXXszTuBl7rtTGV5LdtGgGH3w7xOzc+FZMhFhhRIEiQiw45rrdze53TeczCX77El
+B1V65ZYFAgMBAAECggEAHWWB+MWoj3U/2D6pxDhSQlR6I0uyeZQTc4TMrEWP1OY5
+alf6i/QOihZAtMB0g4xenpuHyeF1C11xOzZ5viEXGi9CiyUFD4vFibpwN/tSjqN+
+5FWxrweFvmZDxHKmhBJlXSLOQk2AegndJR17juFHf9RvTxBtzoYog+WvVKcFCaLU
+4A+5sYppWUYyjb+6huBAj4NJyaZYWUetYcjMvJwoWXiCGlfMJ5qtR0vD0DCJ/kcE
+F6WvJNBleKXIAN0SmyWxS+nCEbeO8Qs3kqSKhVXgSLqGOrGtxD+OZGFMzKCvvxju
+sFPQW1ZXbLvWZBlPnF6IJ3Nyj4foizV6vCbsiIXdUQKBgQD9jJF4fqmtUxAeDPC8
+eFUlXmxvvZDymZ46HBEQVZ6AeDhGQGMfHLFZqwqSS5JV5QFgIq9nyzV0TR2ziWn0
+NTYOB67zcd3okEWADNKfSJnHMBZuzOa9LtkoLQSGe4JpW3mmM6+9762bhCjzFxX/
+TIdOBcFZXgaB0KiWNWR4G/R26QKBgQDIDLJWzxkMQux/o6vlGC7WM5SQgLwEQIwW
+KLc6+vlIUo/SpMnySe/sdDgAJGcgWJh8VKaVx4Ebp700bJL0wKJVREaaMZ3Bnk+M
+Y02c3jDpG0LmtJmC6BRdD7loTWsH5Sjbhr6r61SgpnFowdy4WLaEypmYQd6/Jr4L
+FUtOYpPsvQKBgCIWgvxLMy69Sx5vKPJ9zxy+DCAdwV4Mbyxq15R1nmCxSQeQ4oKt
+Td67UymGBX+M0VmGcESpGl+ven3HzLnraYALYmcSeP4qX12u26ZUkXApM+rjm2X1
+5XY0TzZxZoAZr0o8CrWjgpi09PhxsyBmvo4r0enc7U0Iq5G+Teqj/4L5AoGAeOML
+ReAB/+HVLlCGiHszmmczCJtygpNK0/0otHCDAUw68wx3qH07icS1LojQ9L/07XTt
+8abMgxy6/hn6OALMVgBbNcRz01PKOEit1vSB0+uQYv+RoISEAbSF0tytp+i35uin
+AhbEXgwWjjpQGeop6VbQuCxd4V8VCneEuUpin3UCgYEA7QTlbiVrK9RCUmKkagSC
+5QjqlYvNAlhP0xgI1/mDfOndtO7sdf0K8UvmJDgOblk6p7gMlJ9ehWGSHPQ3H6U3
+CeJPNolsmXF+YYzZoqQ1BULMPZWetj/UaSbWPzpIO31wrhhnUsPr2uJpEWBVN0lP
+bQ8TEJ1ggan6no36koYDNwQ=
+-----END PRIVATE KEY-----
+
+Asymmetric ciphertext:
+b'\x93\xca\x9c\xb5\xad\x9ds`Cx\x0cjg\xc7\xd6\xfc\xafF\xc9<\xfa\xf1O\x8b\x00,\xd0/\xe0Dx1\x0e~\xf0\xda\x10\xaf.\xd1\xe6\x05\xb5\x123\xe3\x99\xccO\xe3\xa8\x1d\xd3\xd6\x98\x0c\x11&\xac\xb8=\x14.\xd3r\'G\xd4u]\xeb\x8f\xd18\x9f\x86\xd9\x84nj\xea\xab\xe0{\xbfL%\x87\xc5\x0c\x9a\xbf\xd6\x0f\xce\r\x0b\xa1\x94\x87Q\xf7K\x11;/\xd0Lg\x04py?w\xfe\xca\x0c\xd4\x14\x07\x99\x08\xe5\x96U\xb5{@l\x7f)2\xa0q\x8feM\x87E\xc2\xa4\xd8[\x1eK\xb5 \x8a`[\xb2\xa5\xb2!,\xc6d\xe1\x95{c\xa7\xf9\x04\x83N\xd3\xb4\xf5\xdd\xc6L\xfe(\x82\x1c\xbc\xafh\xb0\x16r\xc2cf\xe2o\xda\xce\xa7\xa3\xe7u\xf0\x10/\xdc=\x93w!KL[\xf8\xd1\xfe\xfb\xb8\t\xea\xe0\xd7\x97\x81\'vN\xd9\x00\x10\xf5d\x9b\x11\x84\x83L5\x96\xdb\xaf\x1f"\xea\x85\x98C\xbd\'Qr\x9f\xe8\x96{\xbbV\\Q\xffm\x1e\xe2\x1b\xd1'
+Decrypted (asymmetric): message
+
+TEST 2
+
+Symmetric key (keep this secret!):
+NMfT3qCQ5Eqgse8KTfR6A04iVCdtij3FybYvPwbVJs8=
+
+Symmetric ciphertext:
+b'gAAAAABpGj7zs2BE2g8kd31gHJbydkIV_aFg8fPZnUaOkyLp-wdTgKyQCIfkyACit2eqKVNOcitjbsJMNKds1qlOA8zNXK3tsQPK_94miMtmcaQKHNsQNnw='
+Decrypted (symmetric): You only live once
+
+=== Asymmetric encryption demo (RSA) ===
+Public key (can be shared):
+-----BEGIN PUBLIC KEY-----
+MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAuMLh5ZDsGGL04//ZyjKQ
+t2JfhmZ7NKt23DLO0CxhOX8qRpfT0sRMp14U01K5lfWiUEfJHoMay6YVyfZZ6e44
+0qH8WepDjHAKoMsbWRoL0QodA/H4cIDCa+pNnYuLSq0sYXKYrMro4dXs/ejXywsg
+E+7zxz92v5h1mbldUzeZdFy6eMPUzmzYtd6WOyz58uf3ijCmzbIJnFGgSvTubfwC
+4QpInnEUAW4mirTt2BEYipEaSAnq5Oxp5cTeTXhQVshgCIe85KWIpYZ1MSmELkk8
+CUDUfTqgNZ8LabKQPpl/uksql/Yc/VfUbtoXMFbREOtAkNsYsqKSmQtfAv6/Esdw
+CQIDAQAB
+-----END PUBLIC KEY-----
+
+Private key (must be kept secret):
+-----BEGIN PRIVATE KEY-----
+MIIEvAIBADANBgkqhkiG9w0BAQEFAASCBKYwggSiAgEAAoIBAQC4wuHlkOwYYvTj
+/9nKMpC3Yl+GZns0q3bcMs7QLGE5fypGl9PSxEynXhTTUrmV9aJQR8kegxrLphXJ
+9lnp7jjSofxZ6kOMcAqgyxtZGgvRCh0D8fhwgMJr6k2di4tKrSxhcpisyujh1ez9
+6NfLCyAT7vPHP3a/mHWZuV1TN5l0XLp4w9TObNi13pY7LPny5/eKMKbNsgmcUaBK
+9O5t/ALhCkiecRQBbiaKtO3YERiKkRpICerk7GnlxN5NeFBWyGAIh7zkpYilhnUx
+KYQuSTwJQNR9OqA1nwtpspA+mX+6SyqX9hz9V9Ru2hcwVtEQ60CQ2xiyopKZC18C
+/r8Sx3AJAgMBAAECggEAEEAKvoZRL6FnfNSsTvuEzS5MrM1fbX3dt8cLt9VJbVVN
+DnWs2qMrg0Zz8jS60DDRKHqx2ppJHWuDi9Z8KMYsLwFyiKWBMK1LkAIhKwRukOGQ
+9P9/nISEpRlv32kONKCX0E/UFBGKK0/Flvz3WttFBF/ORuJi8z3JbR53sfmoSGq3
+SGk45VO+AqrAYKYD8I67xE/BM6WN7tWeOaUAOxDjS9nngHSJKbv2t0cwscmIM2Eq
+66EysHjjFEJDKAjodtB9fdr/3G3S6j+YM2wf8Ib/42TL5Pze69nSZaL1kXSVmwXn
+c9nvB9sD1yuqMuh9TNIn9WJ4h98+CzipPuVYrfLxYQKBgQD8e7k6iWsSvwBC2mKn
+kxALROeI13f1+06j4/QqIoYiBIeKD7yChe0/OsdY9h+2EvwdccNdncL1Mb2zTuHK
+ginVOqTaiNcQ+b4ZG7PaqGVjqmVLMnpJb7Ta0YmBI+JRezfmcsuulJWuCgNqlOnq
+Q5vqjSkSkMZqVEnOCPtN9Bh7KQKBgQC7Va7qbqM8szMhMNF9kWfjhPSqcu0ZuVYf
+rp0nnuPPskVcjPAyt1DwrCv12PS4v4ZzjjG1SrB5O35by9w+v9SmpY9bTCMlp4Hs
+aylbN35J0PZLEBTgfKJefya++gVk5whGcA/FtMB/fQ9UD85Pus71v4wfHDlfP1s/
+Ifg5bhDJ4QKBgGHzWdPk1f5KzT4iXR2nxxSoIa8L8IUkfsjEOchS5niyCyc7naWB
+cZ4THp1btse7K8X8iY97EdRv/Klgk+Ytgy8u9h+18MGsMdypy6erptH4nB2FMr3k
+sWQm4FKSak20IOataGmNSVhgmBy0Mt9oZUekheem9OLxWkStZVlDtm+pAoGAU6w5
+rEwubPY9aB299C/2DxFblqYucMbvSMddOk0lw6cEhAoPXxex901vdSeqZrpk+0gP
+u8HYgM2p6qZrgTt9Z9Ga7lRbfn4K8eYLWsq2hZHn8C8GpB4HB94TGEnkDuWCNLPo
+142cTVU2e31z0PjHZ8xecabRmVFbGB+8FyqqJQECgYBk/IpyqtWZBzQxhvW5bvI+
+5ZSyqNUksL49uzsgCchI5jz6HUfKskAbMRJLyLPfDJFmPf+v/8qqb/fD9A9Xyb0s
+95X+gp3Huew+/Rc5sD3DH/b5yF8VSN7sADZLKajiz0WwWnFd3tERyoaXp2Xolekj
+M4COErnNLtzuHQ4cwEIrdA==
+-----END PRIVATE KEY-----
+
+Asymmetric ciphertext:
+b'\x8a\x14\x15A\x8cS\xc6\x1d\xaf\xf4\xa8\x0e\x95\xbaO\xd7\x98\xb7\xc2\x91\xd8s\x1cYN/h\xbbL"\xa3\x19\n\xc7\xc0\xcf\x8dX\x15)/\x16SG\x14\xa2\xf2Zz\x85\xe6\xb6\xf9\x99\xe7O\xae\x03\xeci\xa6y?\x89\xb3\xb5\xcaX\xa4\xba\xb5X\x1f\t\xe7\xf8\xc4\x97\xce\xa4\xf5\xa3\x07\xf5\xadOk\xd9N\x90rg}\xf1\xea\x1d\x89;%c\xa6d\xc81\x95"\xaar\x9b\xc3Qe\x83\x96\x85\r\xb7\xa8l\xe8m6\xc3Z\x88\x16\xe6\xa6.\x9e\xc2\x08\x81V\xb7\x83\xc2H\xec\xda\x9c\xb7$\xe5\x9c\xa1\x8bd~\x0f\xf1\xba7\x0e\x85\xb5(\xa7\xe6\xc8\x8c\x11\x9b\xdb\xa3\xa2Kf\xca\x13kM\xb1D\x92\'\xbes\xcb\xe5\xad\xb9xk\xe1\xda\xc6Mh\x13*\x9f#\x81n\nG$\x90\xab\xcd%\x93\xb4\x810\xcd\xa5\xb0\xb3\xc0#~\x93z\'%Ihp\x9er \x1e\x0fp\x82\xbf\xe6\x8fa\x14\x9cE\n\xc02D\xb6\xde5\x81\xb1\xf5\r\x88\x8d\x065\xe0\x14H\x16%cq'
+Decrypted (asymmetric): You only live once
+
+TEST 3
+
+Symmetric key (keep this secret!):
+OvM9Emv1c-f-k0XYc8TyRdWy7yEXTgcI8p2HZIXncaM=
+
+Symmetric ciphertext:
+b'gAAAAABpGj9h2dxY_ao377mYeDwUMwmOYxchOvBM3TKM55tdQQwVee07wxBKHx2ZlBnj319X3OsPn_1WGAli9kxRe4S1QlGuQg=='
+Decrypted (symmetric): Believe in God
+
+=== Asymmetric encryption demo (RSA) ===
+Public key (can be shared):
+-----BEGIN PUBLIC KEY-----
+MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAyORwrNTplmHB+0H6hQka
+YrziKCJnM1Ys34OEkGeP96pftXLTZsSrGSpWvgCs8ivHGQx9BAovjyyuVDGt3QPM
+4Jm8RWUrAgWgP9wqYxJD2sV4sOKYl0N+IRoy/yk2CWu/vXJT+BoViUqhXbeC4CgD
+n9/jfCKo4478oEIphfLkPLePvy09JwSurlhSuissC8nfQPmeQBOit2dv0lAZ44W7
+jrI5y9F24O1a9cpOuEDPqs0b2iowgxjcXcVNTti+YUhM6FXPInbGhXdQTmdvfzia
+H7dJUu7bz45oi68f+Bf+mCzDHOWuoLWI57GEvcr4vW2LvIAvXHpbe7IfzMZYwAvu
+bwIDAQAB
+-----END PUBLIC KEY-----
+
+Private key (must be kept secret):
+-----BEGIN PRIVATE KEY-----
+MIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQDI5HCs1OmWYcH7
+QfqFCRpivOIoImczVizfg4SQZ4/3ql+1ctNmxKsZKla+AKzyK8cZDH0ECi+PLK5U
+Ma3dA8zgmbxFZSsCBaA/3CpjEkPaxXiw4piXQ34hGjL/KTYJa7+9clP4GhWJSqFd
+t4LgKAOf3+N8IqjjjvygQimF8uQ8t4+/LT0nBK6uWFK6KywLyd9A+Z5AE6K3Z2/S
+UBnjhbuOsjnL0Xbg7Vr1yk64QM+qzRvaKjCDGNxdxU1O2L5hSEzoVc8idsaFd1BO
+Z29/OJoft0lS7tvPjmiLrx/4F/6YLMMc5a6gtYjnsYS9yvi9bYu8gC9celt7sh/M
+xljAC+5vAgMBAAECggEAJRnnY0v5DeBlCmm/giVRva2DmQTtiVIffHIWH/M4Z/WL
+sn+P4lls/ftPRMzsI9eI8CvZxM66xNbsJTl9kiVbB5ns5uYNwNRYKaMYIu7jIDq7
+FPPsWXdKCoQDqhMq2yeOpEbCkj4C/zWMwrmbDpnlPXgEU8804L3uEwzVDVtz4nBy
+dFXGlIkJaED7o7EsuRveOx7U6nTP1rtywHXziUBXwkXxwbb8XdC/iCVBBMDaPhPk
+1zuekMbosOQncJRRO80KS8xmBPXBdDOPOrxLHVOiXerb2v1P6eIEQXGl5asKF98/
+TFHdZ+fG3yVfR4VIjw7wFNpMPI1vphdRtv7vzWPROQKBgQDjiLrX+alVuECkJXiX
+U1WNHZZ279BC1Y2Vcp+NAVm41OMizseuaelNMjdLDUs4RlWl9PDDk2JdUux0adGn
+UGRT+Ny6mH03CskzEP9Qh9qjXOlCFqckSWHiKrJBxx9JV2iMQxCSTZsZijOYQRaQ
+UWQgYzeIPZ77Mxu+ltX1lyvWGQKBgQDiBnNZS1ter+Jns1FEdRjuYVZFmyoPrVPE
+ZmEufkdbyjJUR8fHqlYJtIpe5u96lh2SJnx9HnetwiTjaYsTYhqtWyigQ80Hb/+n
+BW4sXOLZ2LkSkKMR2E3rVT2PtERhZDq1Z+u6DUJUkZIikn/YoYRVufTh/Ja8tmHo
+jyvmUfKpxwKBgA5TJ2A9iZmp9fffnA364yH1QOnQA06R304PX1gjQ6DNVld0qUGj
+zVpc1PpWpeuvEelW2GmXt9OkStqxZs+f0hEvU8Yzn359oVkjss9BHlS2nsDYaEFy
+lUUF5x8ZCDE33Y8nEb4EQMWE2+a0AlWnqiQX2wEqz/2EpDSFjobds5bRAoGBAIaB
+ADOrPHxkfn7nnvz2EhgJpKVXaPhbVPYTVtGsJBrjgH/XF3QiUYEFBzLiirCQlJhc
+fsiWUPH+DqWmMTUftHBlRw/YSTKb268w9BdCT10EM15w5BnCdtwMpc3WoLq0Qpuh
+dA4LxeU9m5EnTR1FQNMjDi9NeQZkIm+ag61UJuwRAoGAQU/5Tz7KQgwXxh8eLPGf
+Rd6YO51BEhyQ/+n/SUmWD8NyDrJs2eJOAbl/JQ6Sl9RyZKWP3N4GHbyS5JmQWQZH
+f7WJVDuFtzfbu+xp7ebUvAm76J6prEAZA6nYGE/HSKqmvmvBy+VtJ0EvzjHjvtDP
+osDPJRjdHiHKvh6/Db2Ng2A=
+-----END PRIVATE KEY-----
+
+Asymmetric ciphertext:
+b'ak\xa3\x06y\xb9P\xaf\xbe\x96\xab\x8c7q\xca\xfc\xb9\xc7\xd7\x8b9\xc1\xd9)\x1c\x90_\x931\x05\x03\xa6Tx\xd4\x8d\x0c\xa9\xc1ZH\\R\x11\x0ea\x8b\x9a\x02#\x90uz\x1a\xb89x)\xf1\r\xfa\x94U4\x7fO\xf7\xe7Z.\xe5\xa1\xe9\x9e~G`\x11\xc6\xdf\xe4\x08\xf2\xa6"f\x93%\xb2\xbb\x9a\xcc\x05\xff\\[\xd99\xbd|\xbe\x0b\xab\x85\xe1\xa7B)x\x9e6B\nl\xedjKh\xbe\x87\xb1\xd2Iq\xd5\x83\xa8W\xeb\xc9\xe2\x07\xc3Y\xfbL\x0e9\xb4&\xb9\xeakT3\x89.l\xf6\xf5\xedH\xa8gt\xe1\\\xe6\xe4}9^p\x95\xef\xd8\n\x13L\xe8\xe2\xca\xcfy?\xd3\xc5\xeaf\x9fI\xb4\xd5Ig\x1a\x14\x8f\xfa5*\xcb\xf1"\x8a\xbe\xe0\x16\xe0\x05\xff\xbf\xf8\xa3\x1dg\xca\xcd\x9c\x1b\x07\x0fN\x00\xcd\x8f=)\xc2\xb0\xb9[\x85f\x06\x1a1&r\x99\xfe\xf6\xdc\'?\xf6\xa3b\xbc"\xdblCyr\x7f`\xde\xbf\xd9B\x94\x82\xda\xa9['
+Decrypted (asymmetric): Believe in God
